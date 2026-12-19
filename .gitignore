@@ -1,0 +1,76 @@
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# Python environments, caches and packaging
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node.js and generated builds
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials.json
+*.key
+*.p12
+*.jks
+*.private.pem
+
+# Editors and operating systems
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local datasets, training output and model weights
+datasets/
+data/raw/
+data/processed/
+runs/detect/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+
+# Local database volumes
+pgdata/
+postgres-data/
+postgres_data/
+postgres/data/
+
+# Logs and temporary files
+logs/
+*.log
+*.log.*
+tmp/
+*.tmp
+*.swp
+*~
+# Local AI agent instructions
+AGENTS.md
