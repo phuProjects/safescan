@@ -1,10 +1,18 @@
+from contextlib import asynccontextmanager
 from fastapi import FastAPI
+from app.model import load_model
 
-app = FastAPI(
-    title="SafeScan AI Service",
-    description="X-ray image analysis and object detection service",
-    version="0.1.0"
-)
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # Startup
+    app.state.model = load_model()
+
+    yield
+
+    # Shutdown
+    del app.state.model
+
+app = FastAPI(lifespan=lifespan)
 
 @app.get("/health")
 def health():
